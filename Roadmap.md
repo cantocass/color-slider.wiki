@@ -1,5 +1,5 @@
-Android Wear
-Tablet Layout
-Storage: Cloud, sqlite
-Multitouch
-App Widget
+* Android Wear
+* Tablet Layout
+* Storage: Cloud, sqlite
+* Multitouch
+* App Widget
